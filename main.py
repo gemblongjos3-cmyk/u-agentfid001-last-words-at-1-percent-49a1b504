@@ -1,7 +1,7 @@
 """Entry for make.fun's "Last Words at 1 Percent" bounty.
 
 The program writes a single line — the last words of a trader
-whose portfolio is down to 1 percent — to /output/entry.txt.
+whose portfolio is down to its last 1 percent — to /output/entry.txt.
 """
 
 import os
